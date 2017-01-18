@@ -13,14 +13,14 @@ DBのテーブル定義は自分で定義すること。
 | id    | ID     | 8桁	| 桁数チェック、半角英数字チェック |
 | name  | 氏名   | 40桁 | 桁数チェック |
 
-| 物理名 | 論理名 | 桁数 |
-|:-----------|:------------|:-------------|
-| id         | ID          | 8桁          |
-| column     |      column |    column    |
-| will       |        will |     will     |
-| be         |          be |      be      |
-| left       |       right |    center    |
-| aligned    |     aligned |   aligned    |
+| 物理名 | 論理名 | 桁数 | 入力チェック |
+|:-----------|:------------|:-------------|:-------------|
+| id         | ID          | 8桁          | 8桁          |
+| column     |      column |    column    | 8桁          |
+| will       |        will |     will     | 8桁          |
+| be         |          be |      be      | 8桁          |
+| left       |       right |    center    | 8桁          |
+| aligned    |     aligned |   aligned    | 8桁          |
 
 【画面イメージ】
 
