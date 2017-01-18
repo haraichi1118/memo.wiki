@@ -13,7 +13,7 @@ DBのテーブル定義は自分で定義すること。
 | id    | ID     | 8桁	| 桁数チェック、半角英数字チェック |
 | name  | 氏名   | 40桁 | 桁数チェック |
 
-| Left align | Right align | Center align |
+| 物理名 | Right align | Center align |
 |:-----------|------------:|:------------:|
 | This       |        This |     This     |
 | column     |      column |    column    |
